@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Briefing matinal</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <section>
+          <p class="eyebrow">Briefing matinal</p>
+          <h1 id="today-title">Bonjour</h1>
+          <p id="today-subtitle" class="muted">Paris · semaine projet</p>
+        </section>
+        <section class="clock-panel" aria-label="Fuseau horaire">
+          <span class="label">Paris</span>
+          <strong id="paris-time">--:--</strong>
+          <span id="paris-date">Europe/Paris</span>
+        </section>
+      </header>
+
+      <section class="overview-grid" aria-label="Vue d'ensemble">
+        <article class="metric">
+          <span class="label">Agenda</span>
+          <strong id="agenda-count">0</strong>
+          <span id="agenda-next">Aucun rendez-vous charge</span>
+        </article>
+        <article class="metric">
+          <span class="label">Meteo</span>
+          <strong id="weather-temp">--</strong>
+          <span id="weather-detail">Chargement Perpignan, Paris, Levallois</span>
+        </article>
+        <article class="metric">
+          <span class="label">Bitcoin</span>
+          <strong id="btc-price">--</strong>
+          <span id="btc-change">Marche crypto</span>
+        </article>
+        <article class="metric">
+          <span class="label">Projet</span>
+          <strong id="project-week">S--</strong>
+          <span id="project-focus">Priorites issues du calendrier</span>
+        </article>
+      </section>
+
+      <section class="main-grid">
+        <article class="panel agenda-panel">
+          <div class="panel-title">
+            <h2>Agenda du jour</h2>
+            <a id="calendar-link" href="https://calendar.google.com/calendar/u/0/r/day" target="_blank" rel="noreferrer">Ouvrir</a>
+          </div>
+          <ol id="agenda-list" class="agenda-list"></ol>
+        </article>
+
+        <article class="panel">
+          <div class="panel-title">
+            <h2>Meteo</h2>
+            <button id="refresh-weather" type="button">Actualiser</button>
+          </div>
+          <div id="weather-list" class="weather-list"></div>
+        </article>
+
+        <article class="panel links-panel">
+          <div class="panel-title">
+            <h2>Liens rapides</h2>
+          </div>
+          <div id="quick-links" class="quick-links"></div>
+        </article>
+
+        <article class="panel watch-panel">
+          <div class="panel-title">
+            <h2>Veille du matin</h2>
+            <span id="watch-updated" class="muted">Sources pretes</span>
+          </div>
+          <div id="watch-topics" class="watch-topics"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

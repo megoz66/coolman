@@ -1,0 +1,78 @@
+{
+  "profile": {
+    "name": "C. Gomez",
+    "timezone": "Europe/Paris",
+    "projectWeekStart": "2026-01-05"
+  },
+  "calendar": {
+    "provider": "google",
+    "url": "https://calendar.google.com/calendar/u/0/r/day",
+    "events": [
+      {
+        "title": "Depart Toinou",
+        "start": "2026-05-17T15:30:00+02:00",
+        "end": "2026-05-17T16:30:00+02:00",
+        "url": "https://www.google.com/calendar/event?eid=XzZjcjM2ZTIyNnNwM2liOWg2Y3E0OGI5azY0c2owYmExNzEyNDRiOWs4Z3EzYWRxMjhjcGo2ZTI2OG8gY2dvbWV6dmlyc2VkYUBt&ctz=Europe/Paris"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "Jira RMC BFM",
+      "hint": "Travail",
+      "url": "https://jira.bfmtv.com"
+    },
+    {
+      "label": "Confluence RMC BFM",
+      "hint": "Documentation",
+      "url": "https://confluence.bfmtv.com"
+    },
+    {
+      "label": "GitHub",
+      "hint": "megoz66",
+      "url": "https://github.com/megoz66"
+    },
+    {
+      "label": "X",
+      "hint": "C Gomez / CEDAR Gomez Girseda",
+      "url": "https://x.com/search?q=C%20Gomez%20CEDAR%20Gomez%20GIRSEDA"
+    },
+    {
+      "label": "MREL",
+      "hint": "Adresse Notion non trouvee",
+      "url": "#"
+    }
+  ],
+  "locations": [
+    {
+      "name": "Paris",
+      "latitude": 48.8566,
+      "longitude": 2.3522
+    },
+    {
+      "name": "Levallois",
+      "latitude": 48.8932,
+      "longitude": 2.2879
+    },
+    {
+      "name": "Perpignan",
+      "latitude": 42.6887,
+      "longitude": 2.8948
+    }
+  ],
+  "watchTopics": [
+    "Actus broadcast et medias",
+    "Innovation medias",
+    "EI-tech",
+    "Crypto et marches",
+    "Jeux video",
+    "Perpignan",
+    "France",
+    "Paris",
+    "Levallois",
+    "Geopolitique",
+    "Monde",
+    "Espace",
+    "Nature et climat"
+  ]
+}
